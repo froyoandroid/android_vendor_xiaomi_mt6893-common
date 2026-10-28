@@ -10057,3 +10057,67 @@ prebuilt_etc_xml {
     soc_specific: true,
 }
 
+cc_prebuilt_library_shared {
+    name: "libnotifyaudiohal",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libnotifyaudiohal.so",
+            ],
+            shared_libs: [
+                "libbase",
+                "libbinder",
+                "liblog",
+                "libhidlbase",
+                "libutils",
+                "libcutils",
+                "libxml2",
+                "android.hardware.audio@7.0",
+                "android.hardware.audio.common@7.0",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "sensors.elliptic@2.0",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/hw/sensors.elliptic@2.0.so",
+            ],
+            shared_libs: [
+                "android.hardware.sensors@2.0",
+                "android.hardware.sensors@2.0-ScopedWakelock",
+                "libhidlbase",
+                "libbase",
+                "liblog",
+                "libutils",
+                "libnotifyaudiohal",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "hw",
+    prefer: true,
+    soc_specific: true,
+}
