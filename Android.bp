@@ -3579,6 +3579,7 @@ cc_prebuilt_library_shared {
                 "libhwbinder",
                 "libhidltransport",
                 "libprocessgroup",
+                "libprocessgroup_shim",
                 "libbase",
                 "libnativewindow",
                 "libladder",
@@ -4656,10 +4657,10 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libcodec2_mtk_vdec.so",
             ],
             shared_libs: [
-                "libformatter",
+                "libformatter_mtk",
                 "libdpframework",
                 "android.hardware.graphics.bufferqueue@2.0",
-                "libui-v34",
+                "libui-v32",
                 "libgralloc_extra",
                 "libexpat",
                 "libsync",
@@ -4704,10 +4705,10 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libcodec2_mtk_venc.so",
             ],
             shared_libs: [
-                "libformatter",
+                "libformatter_mtk",
                 "libdpframework",
                 "android.hardware.graphics.bufferqueue@2.0",
-                "libui-v34",
+                "libui-v32",
                 "libgralloc_extra",
                 "libexpat",
                 "libsync",
@@ -4915,7 +4916,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libformatter",
+    name: "libformatter_mtk",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -4923,7 +4924,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libformatter.so",
+                "proprietary/vendor/lib64/libformatter_mtk.so",
             ],
             shared_libs: [
                 "libion_mtk",
@@ -7021,7 +7022,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libmnl",
+    name: "libmnl_mtk",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -7029,7 +7030,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/mt6893/libmnl.so",
+                "proprietary/vendor/lib64/mt6893/libmnl_mtk.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -9314,7 +9315,7 @@ cc_prebuilt_binary {
                 "proprietary/vendor/bin/mnld",
             ],
             shared_libs: [
-                "libmnl",
+                "libmnl_mtk",
                 "libcurl",
                 "libcutils",
                 "libnvram",
@@ -9704,10 +9705,10 @@ install_symlink {
 }
 
 install_symlink {
-    name: "vendor_lib64_libmnl_so",
+    name: "vendor_lib64_libmnl_mtk_so",
     soc_specific: true,
-    installed_location: "lib64/libmnl.so",
-    symlink_target: "/vendor/lib64/mt6893/libmnl.so",
+    installed_location: "lib64/libmnl_mtk.so",
+    symlink_target: "/vendor/lib64/mt6893/libmnl_mtk.so",
 }
 
 install_symlink {
@@ -9777,7 +9778,7 @@ cc_prebuilt_library_shared {
                 "libhidlbase",
                 "liblog",
                 "libstagefright_bufferpool@2.0.1",
-                "libui-v34",
+                "libui-v32",
                 "libutils",
                 "libstagefright_bufferqueue_helper-v33",
                 "libcodec2_hidl_plugin-v31",
@@ -9821,7 +9822,7 @@ cc_prebuilt_library_shared {
                 "libhidlbase",
                 "liblog",
                 "libstagefright_bufferpool@2.0.1",
-                "libui-v34",
+                "libui-v32",
                 "libutils",
                 "libstagefright_bufferqueue_helper-v33",
                 "libcodec2_hidl_plugin-v31",
@@ -9867,7 +9868,7 @@ cc_prebuilt_library_shared {
                 "libhidlbase",
                 "liblog",
                 "libstagefright_bufferpool@2.0.1",
-                "libui-v34",
+                "libui-v32",
                 "libutils",
                 "libstagefright_bufferqueue_helper-v33",
                 "libcodec2_hidl_plugin-v31",
@@ -9967,7 +9968,7 @@ cc_prebuilt_library_shared {
                 "libnativewindow",
                 "libstagefright_foundation-v33",
                 "libstagefright_bufferpool@2.0.1",
-                "libui-v34",
+                "libui-v32",
                 "libutils",
                 "libc++",
                 "libc",

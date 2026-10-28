@@ -371,7 +371,7 @@ PRODUCT_PACKAGES += \
     libdlbdsservice \
     libdre \
     libforkexecwrap \
-    libformatter \
+    libformatter_mtk \
     libgamehdr \
     libged \
     libgf_ca \
@@ -443,7 +443,7 @@ PRODUCT_PACKAGES += \
     libDR \
     libaiselector \
     libdpframework \
-    libmnl \
+    libmnl_mtk \
     libneuron_platform.vpu \
     libneuron_runtime.5 \
     libneuron_runtime \
@@ -545,7 +545,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libDR_so \
     vendor_lib64_libaiselector_so \
     vendor_lib64_libdpframework_so \
-    vendor_lib64_libmnl_so \
+    vendor_lib64_libmnl_mtk_so \
     vendor_lib64_libmtk_drvb_so \
     vendor_lib64_libneuron_platform_vpu_so \
     vendor_lib64_libneuron_runtime_5_so \
