@@ -348,8 +348,10 @@ PRODUCT_PACKAGES += \
     libaal_key \
     libaal_mtk \
     libaalservice \
+    libadpcmdec_mtk \
     libaiselector_cust \
     libaispq \
+    libalacdec_mtk \
     libappgamepq \
     libapu_mdw \
     libapu_mdw_batch \
@@ -562,6 +564,9 @@ PRODUCT_PACKAGES += \
     libcodec2_hidl@1.2-v31 \
     libcodec2_hidl_plugin-v31 \
     libcodec2_soft_common-v31 \
+    libcodec2_soft_mtk_alacdec \
+    libcodec2_soft_mtk_imaadpcmdec \
+    libcodec2_soft_mtk_msadpcmdec \
     libcodec2_vndk-v31 \
     libsfplugin_ccodec_utils-v31 \
     libstagefright_bufferqueue_helper-v33 \
