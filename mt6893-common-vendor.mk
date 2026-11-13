@@ -676,7 +676,6 @@ PRODUCT_PACKAGES += \
     HotwordEnrollmentXGoogleRISCV \
     com.android.hotwordenrollment.common.util \
     android.hardware.neuralnetworks@1.3-service-mtk-mdla-dsp-gpu.xml \
-    fod.xml \
     gnss-mtk.xml \
     gnss@2.1-service.xml \
     manifest_android.hardware.drm@1.4-service.widevine.xml \
