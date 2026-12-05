@@ -415,8 +415,6 @@ PRODUCT_PACKAGES += \
     libdapparamstorage \
     libdeccfg \
     libfile_op \
-    libgz_gp_client \
-    libgz_uree \
     libimsg_log \
     libladder \
     libmtcloader \
@@ -444,13 +442,8 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.bluetooth.audio@2.2 \
     vendor.mediatek.hardware.nvram@1.0 \
     vendor.mediatek.hardware.nvram@1.1 \
-    AV1SecureVdecCA \
-    AVCSecureVdecCA \
-    HEVCSecureVdecCA \
-    VP9SecureVdecCA \
     audio.r_submix.mt6893 \
     sound_trigger.primary.default \
-    libAVCSecureVencCA \
     libMtkSpeechEnh \
     lib_iir \
     lib_speech_enh \
