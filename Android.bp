@@ -3244,28 +3244,29 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/egl/mt6893/libGLES_mali.so",
             ],
             shared_libs: [
-                "libgpud_shim",
+                "libmali_r56ext",
+                "libmali_compat_stubs",
+                "libmali_iostream",
                 "android.hardware.graphics.allocator-V2-ndk",
                 "libbinder_ndk",
                 "liblog",
-                "libutilscallstack",
                 "libbase",
                 "libnativewindow",
                 "libutils",
-                "android.hardware.graphics.mapper@4.0",
-                "libgralloctypes",
-                "libhidlbase",
                 "libgpu_aux",
                 "libion",
                 "libged",
                 "libgpud",
                 "libgralloc_extra",
-                "libladder",
                 "libgralloc_metadata",
                 "libgralloctypes_mtk",
                 "libcutils",
+                "libutilscallstack",
+                "libmtk_mali_user",
+                "vendor.mediatek.hardware.graphics-V1-ndk",
+                "libhidlbase",
+                "libgralloctypes",
                 "libhardware",
-                "android.hardware.graphics.common-V7-ndk",
                 "libdmabufheap",
                 "libz",
                 "libc++",
@@ -5150,8 +5151,9 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libgpud.so",
             ],
             shared_libs: [
-                "android.hardware.graphics.common-V7-ndk",
-                "android.hardware.graphics.allocator-V2-ndk",
+                "libmali_r56ext",
+                "libmali_compat_stubs",
+                "libmali_iostream",
                 "libcutils",
                 "libutils",
                 "libutilscallstack",
@@ -5162,6 +5164,8 @@ cc_prebuilt_library_shared {
                 "libgralloc_extra",
                 "libhidlbase",
                 "libgralloctypes",
+                "android.hardware.graphics.common-V7-ndk",
+                "android.hardware.graphics.allocator-V2-ndk",
                 "libc++",
                 "libc",
                 "libm",
@@ -10518,4 +10522,203 @@ install_symlink {
     soc_specific: true,
     installed_location: "lib64/libarm_mali_config_sysprops.so",
     symlink_target: "/vendor/lib64/mt6893/libarm_mali_config_sysprops.so",
+}
+
+// Mali r56p0 (chopin) extras
+
+cc_prebuilt_library_shared {
+    name: "libmali_r56ext",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libmali_r56ext.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libm",
+                "libdl",
+                "libc",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libmali_compat_stubs",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libmali_compat_stubs.so",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libmali_iostream",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libmali_iostream.so",
+            ],
+            shared_libs: [
+                "libc",
+                "libc++",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libmtk_mali_user",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libmtk_mali_user.so",
+            ],
+            shared_libs: [
+                "libmali_r56ext",
+                "libmali_compat_stubs",
+                "libmali_iostream",
+                "libgralloc_extra",
+                "libutils",
+                "libutilscallstack",
+                "libcutils",
+                "liblog",
+                "libged",
+                "android.hardware.graphics.common@1.2",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "vendor.mediatek.hardware.graphics-V1-ndk",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/vendor.mediatek.hardware.graphics-V1-ndk.so",
+            ],
+            shared_libs: [
+                "libmali_r56ext",
+                "libmali_compat_stubs",
+                "libmali_iostream",
+                "libbinder_ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "arm.mali.platform-V2-ndk",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/arm.mali.platform-V2-ndk.so",
+            ],
+            shared_libs: [
+                "libmali_r56ext",
+                "libmali_compat_stubs",
+                "libmali_iostream",
+                "libbinder_ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libgpudataproducer",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libgpudataproducer.so",
+            ],
+            shared_libs: [
+                "libmali_r56ext",
+                "libmali_compat_stubs",
+                "libmali_iostream",
+                "liblog",
+                "libbase",
+                "libdmabufheap",
+                "libgpu_aux",
+                "libion",
+                "libged",
+                "libgpud",
+                "libgralloc_extra",
+                "libgralloc_metadata",
+                "libgralloctypes_mtk",
+                "libcutils",
+                "libutils",
+                "libnativewindow",
+                "libutilscallstack",
+                "libmtk_mali_user",
+                "vendor.mediatek.hardware.graphics-V1-ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
 }

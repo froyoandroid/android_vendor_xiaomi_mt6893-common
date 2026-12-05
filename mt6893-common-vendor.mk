@@ -568,6 +568,13 @@ PRODUCT_PACKAGES += \
     libgoodixhwfingerprint \
     libgpu_aux \
     libgpud \
+    arm.mali.platform-V2-ndk \
+    libgpudataproducer \
+    libmali_compat_stubs \
+    libmali_iostream \
+    libmali_r56ext \
+    libmtk_mali_user \
+    vendor.mediatek.hardware.graphics-V1-ndk \
     libGLESr32p1 \
     libgpud_stock \
     arm.graphics-V5-ndk \
