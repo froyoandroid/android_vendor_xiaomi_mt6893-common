@@ -2935,7 +2935,6 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/egl/mt6893/libGLES_mali.so",
             ],
             shared_libs: [
-                "libgpud_shim",
                 "android.hardware.graphics.allocator-V2-ndk",
                 "libbinder_ndk",
                 "liblog",
