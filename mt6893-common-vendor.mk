@@ -158,7 +158,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/mt6893-common/proprietary/vendor/etc/init/vendor.mediatek.hardware.mmagent@1.1-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.mmagent@1.1-service.rc \
     vendor/xiaomi/mt6893-common/proprietary/vendor/etc/init/vendor.mediatek.hardware.mms@1.6-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.mms@1.6-service.rc \
     vendor/xiaomi/mt6893-common/proprietary/vendor/etc/init/vendor.mediatek.hardware.nvram@1.1-sevice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.nvram@1.1-sevice.rc \
-    vendor/xiaomi/mt6893-common/proprietary/vendor/etc/init/vendor.mediatek.hardware.pq@2.2-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.pq@2.2-service.rc \
     vendor/xiaomi/mt6893-common/proprietary/vendor/etc/init/vendor.microtrust.hardware.soter@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.microtrust.hardware.soter@1.0-service.rc \
     vendor/xiaomi/mt6893-common/proprietary/vendor/etc/init/vendor.microtrust.hardware.thh@2.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.microtrust.hardware.thh@2.0-service.rc \
     vendor/xiaomi/mt6893-common/proprietary/vendor/etc/init/vpud.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vpud.rc \
@@ -499,13 +498,11 @@ PRODUCT_PACKAGES += \
     gatekeeper.beanpod \
     gatekeeper.mitee \
     gps.default \
-    hwcomposer.mt6893 \
     vulkan.mali \
     sensors.elliptic@2.0 \
     sensors.mt6893 \
     vendor.mediatek.hardware.mms@1.6-impl \
     vendor.mediatek.hardware.nvram@1.1-impl \
-    vendor.mediatek.hardware.pq@2.13-impl \
     vendor.mediatek.hardware.videotelephony@1.0-impl \
     libDefaultFpsActor \
     libFrameRecord \
@@ -515,7 +512,6 @@ PRODUCT_PACKAGES += \
     libaal_cust \
     libaal_key \
     libaal_mtk \
-    libaalservice \
     libadpcmdec_mtk \
     libaiselector_cust \
     libaispq \
@@ -539,7 +535,6 @@ PRODUCT_PACKAGES += \
     libcodec2_mtk_venc \
     libcodec2_vpp_qt_plugin \
     libcodec2_vpp_rs_plugin \
-    libcomposer_ext \
     libdlbdsservice \
     libdre \
     libforkexecwrap \
@@ -548,7 +543,6 @@ PRODUCT_PACKAGES += \
     libgf_ca \
     libgf_hal \
     libgoodixhwfingerprint \
-    libgpu_aux \
     libGLESr32p1 \
     libgpud_stock \
     libarm_egl_properties_sysprop \
@@ -567,7 +561,6 @@ PRODUCT_PACKAGES += \
     libksensor \
     libmipc \
     libmmagent \
-    libmml \
     libmnetlink_v104 \
     libmtk-fusion-ril-prop-vsim \
     libmtk-ril \
@@ -590,8 +583,6 @@ PRODUCT_PACKAGES += \
     libnir_neon_driver_ndk.mtk.vndk \
     liboemcrypto \
     libpq_cust_base \
-    libpqframework \
-    libpqparamparser \
     libratconfig \
     librilfusion \
     librpc \
@@ -616,8 +607,6 @@ PRODUCT_PACKAGES += \
     arm.graphics-V1-ndk_platform \
     arm.graphics-ndk_platform \
     libDR \
-    libaiselector \
-    libdpframework \
     libmnl_mtk \
     libnotifyaudiohal \
     libneuron_platform.vpu \
@@ -631,7 +620,6 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.apuware.hmp@1.0 \
     vendor.mediatek.hardware.apuware.utils@2.0 \
     vendor.mediatek.hardware.apuware.xrp@2.0 \
-    vendor.mediatek.hardware.composer_ext@1.0 \
     vendor.mediatek.hardware.mmagent@1.0 \
     vendor.mediatek.hardware.mmagent@1.1 \
     vendor.mediatek.hardware.mms@1.0 \
@@ -690,7 +678,6 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.mmagent@1.1-service \
     vendor.mediatek.hardware.mms@1.6-service \
     vendor.mediatek.hardware.nvram@1.1-service \
-    vendor.mediatek.hardware.pq@2.2-service \
     vendor.microtrust.hardware.soter@1.0-service \
     vendor.microtrust.hardware.thh@2.0-service \
     vtservice_hidl \
@@ -716,8 +703,6 @@ PRODUCT_PACKAGES += \
     vendor_lib64_arm_graphics-V1-ndk_platform_so \
     vendor_lib64_arm_graphics-ndk_platform_so \
     vendor_lib64_libDR_so \
-    vendor_lib64_libaiselector_so \
-    vendor_lib64_libdpframework_so \
     vendor_lib64_libmnl_mtk_so \
     vendor_lib64_libmtk_drvb_so \
     vendor_lib64_libneuron_platform_vpu_so \
