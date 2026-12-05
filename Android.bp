@@ -9,6 +9,7 @@ soong_namespace {
         "hardware/mediatek/libion_mtk",
         "hardware/mediatek/libmtkperf_client",
         "hardware/xiaomi",
+        "vendor/motorola/lyriq-chopin",
     ],
 }
 
@@ -493,8 +494,6 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
-
 
 cc_prebuilt_library_shared {
     name: "libladder",
@@ -3544,100 +3543,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "android.hardware.graphics.allocator@4.0-impl-mediatek",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/hw/mt6893/android.hardware.graphics.allocator@4.0-impl-mediatek.so",
-            ],
-            shared_libs: [
-                "android.hardware.graphics.common@1.2",
-                "libgralloc_extra",
-                "libgralloc_metadata",
-                "libgralloctypes_mtk",
-                "libged",
-                "libgpud",
-                "libutilscallstack",
-                "libion_mtk",
-                "libhardware",
-                "liblog",
-                "libbase",
-                "libcutils",
-                "libdmabufheap",
-                "libion",
-                "libsync",
-                "libutils",
-                "libnativewindow",
-                "libhidlbase",
-                "libgralloctypes",
-                "libdrm",
-                "android.hardware.graphics.allocator@4.0",
-                "android.hardware.graphics.mapper@4.0",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "hw/mt6893",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "android.hardware.graphics.mapper@4.0-impl-mediatek",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/hw/mt6893/android.hardware.graphics.mapper@4.0-impl-mediatek.so",
-            ],
-            shared_libs: [
-                "android.hardware.graphics.common@1.2",
-                "libgralloc_extra",
-                "libgralloc_metadata",
-                "libgralloctypes_mtk",
-                "libged",
-                "libgpud",
-                "libutilscallstack",
-                "libion_mtk",
-                "libhardware",
-                "liblog",
-                "libbase",
-                "libcutils",
-                "libdmabufheap",
-                "libion",
-                "libsync",
-                "libutils",
-                "libnativewindow",
-                "libhidlbase",
-                "libgralloctypes",
-                "libdrm",
-                "arm.graphics-V1-ndk_platform",
-                "android.hardware.graphics.mapper@4.0",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "hw/mt6893",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "vulkan.mali",
     owner: "xiaomi",
     strip: {
@@ -4895,36 +4800,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libged",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libged.so",
-            ],
-            shared_libs: [
-                "libcutils",
-                "libutils",
-                "liblog",
-                "libsync",
-                "libnativewindow",
-                "libhidlbase",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libgf_ca",
     owner: "xiaomi",
     strip: {
@@ -5047,136 +4922,6 @@ cc_prebuilt_library_shared {
                 "vendor.mediatek.hardware.mms@1.5",
                 "libc++",
                 "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libgpud",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libgpud.so",
-            ],
-            shared_libs: [
-                "android.hardware.graphics.common-V7-ndk",
-                "android.hardware.graphics.allocator-V2-ndk",
-                "libcutils",
-                "libutils",
-                "libutilscallstack",
-                "liblog",
-                "libsync",
-                "libhardware",
-                "libnativewindow",
-                "libgralloc_extra",
-                "libhidlbase",
-                "libgralloctypes",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libgralloc_extra",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libgralloc_extra.so",
-            ],
-            shared_libs: [
-                "libhardware",
-                "libcutils",
-                "libutils",
-                "liblog",
-                "libion",
-                "libdmabufheap",
-                "libged",
-                "libutilscallstack",
-                "android.hardware.graphics.common@1.2",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libgralloc_metadata",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libgralloc_metadata.so",
-            ],
-            shared_libs: [
-                "android.hardware.graphics.mapper@4.0",
-                "libhidlbase",
-                "libcutils",
-                "libutils",
-                "liblog",
-                "libion",
-                "libc",
-                "libc++",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libgralloctypes_mtk",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libgralloctypes_mtk.so",
-            ],
-            shared_libs: [
-                "android.hardware.graphics.mapper@4.0",
-                "libhidlbase",
-                "libhardware",
-                "libcutils",
-                "libutils",
-                "liblog",
-                "libion",
-                "libc",
-                "libc++",
                 "libm",
                 "libdl",
             ],
@@ -8624,35 +8369,6 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "android.hardware.graphics.allocator@4.0-service-mediatek",
-    owner: "xiaomi",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/hw/android.hardware.graphics.allocator@4.0-service-mediatek",
-            ],
-            shared_libs: [
-                "android.hardware.graphics.allocator@4.0",
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "hw",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
     name: "android.hardware.keymaster@4.0-service.beanpod",
     owner: "xiaomi",
     target: {
@@ -9559,20 +9275,6 @@ install_symlink {
 }
 
 install_symlink {
-    name: "vendor_lib64_hw_android_hardware_graphics_allocator@4_0-impl-mediatek_so",
-    soc_specific: true,
-    installed_location: "lib64/hw/android.hardware.graphics.allocator@4.0-impl-mediatek.so",
-    symlink_target: "/vendor/lib64/hw/mt6893/android.hardware.graphics.allocator@4.0-impl-mediatek.so",
-}
-
-install_symlink {
-    name: "vendor_lib64_hw_android_hardware_graphics_mapper@4_0-impl-mediatek_so",
-    soc_specific: true,
-    installed_location: "lib64/hw/android.hardware.graphics.mapper@4.0-impl-mediatek.so",
-    symlink_target: "/vendor/lib64/hw/mt6893/android.hardware.graphics.mapper@4.0-impl-mediatek.so",
-}
-
-install_symlink {
     name: "vendor_lib64_hw_vulkan_mali_so",
     soc_specific: true,
     installed_location: "lib64/hw/vulkan.mali.so",
@@ -10308,32 +10010,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "arm.graphics-V5-ndk",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/mt6893/arm.graphics-V5-ndk.so",
-            ],
-            shared_libs: [
-                "libbinder_ndk",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "mt6893",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libarm_egl_properties_sysprop",
     owner: "xiaomi",
     strip: {
@@ -10409,13 +10085,6 @@ cc_prebuilt_library_shared {
     relative_install_path: "mt6893",
     prefer: true,
     soc_specific: true,
-}
-
-install_symlink {
-    name: "vendor_lib64_arm_graphics-V5-ndk_so",
-    soc_specific: true,
-    installed_location: "lib64/arm.graphics-V5-ndk.so",
-    symlink_target: "/vendor/lib64/mt6893/arm.graphics-V5-ndk.so",
 }
 
 install_symlink {

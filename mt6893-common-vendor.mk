@@ -6,11 +6,6 @@ PRODUCT_SOONG_NAMESPACES += \
     vendor/xiaomi/mt6893-common
 
 PRODUCT_COPY_FILES += \
-    vendor/xiaomi/mt6893-common/proprietary/vendor/etc/gralloc/cam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gralloc/cam.xml \
-    vendor/xiaomi/mt6893-common/proprietary/vendor/etc/gralloc/dpu.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gralloc/dpu.xml \
-    vendor/xiaomi/mt6893-common/proprietary/vendor/etc/gralloc/dpu_aeu.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gralloc/dpu_aeu.xml \
-    vendor/xiaomi/mt6893-common/proprietary/vendor/etc/gralloc/gpu.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gralloc/gpu.xml \
-    vendor/xiaomi/mt6893-common/proprietary/vendor/etc/gralloc/vpu.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gralloc/vpu.xml \
     vendor/xiaomi/mt6893-common/proprietary/vendor/etc/mali_platform.config:$(TARGET_COPY_OUT_VENDOR)/etc/mali_platform.config \
     vendor/xiaomi/mt6893-common/proprietary/system_ext/etc/permissions/com.android.hotwordenrollment.common.util.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/com.android.hotwordenrollment.common.util.xml \
     vendor/xiaomi/mt6893-common/proprietary/vendor/etc/.tp/thermal.conf:$(TARGET_COPY_OUT_VENDOR)/etc/.tp/thermal.conf \
@@ -137,7 +132,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/mt6893-common/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_Verizon_Wireless.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_Verizon_Wireless.xml \
     vendor/xiaomi/mt6893-common/proprietary/vendor/etc/init/android.hardware.drm@1.4-service.widevine.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.drm@1.4-service.widevine.rc \
     vendor/xiaomi/mt6893-common/proprietary/vendor/etc/init/android.hardware.gnss-service.mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.gnss-service.mediatek.rc \
-    vendor/xiaomi/mt6893-common/proprietary/vendor/etc/init/android.hardware.graphics.allocator@4.0-service-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.graphics.allocator@4.0-service-mediatek.rc \
     vendor/xiaomi/mt6893-common/proprietary/vendor/etc/init/android.hardware.keymaster@4.0-service.beanpod.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.keymaster@4.0-service.beanpod.rc \
     vendor/xiaomi/mt6893-common/proprietary/vendor/etc/init/android.hardware.keymaster@4.0-service.mitee.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.keymaster@4.0-service.mitee.rc \
     vendor/xiaomi/mt6893-common/proprietary/vendor/etc/init/android.hardware.media.c2@1.2-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.media.c2@1.2-mediatek.rc \
@@ -513,8 +507,6 @@ PRODUCT_PACKAGES += \
     gatekeeper.mitee \
     gps.default \
     hwcomposer.mt6893 \
-    android.hardware.graphics.allocator@4.0-impl-mediatek \
-    android.hardware.graphics.mapper@4.0-impl-mediatek \
     vulkan.mali \
     sensors.elliptic@2.0 \
     sensors.mt6893 \
@@ -560,25 +552,18 @@ PRODUCT_PACKAGES += \
     libforkexecwrap \
     libformatter_mtk \
     libgamehdr \
-    libged \
     libgf_ca \
     libgf_hal \
     libgoodixhwfingerprint \
     libgpu_aux \
-    libgpud \
     libGLESr32p1 \
     libgpud_stock \
-    arm.graphics-V5-ndk \
     libarm_egl_properties_sysprop \
     libarm_gralloc_properties_sysprop \
     libarm_mali_config_sysprops \
-    vendor_lib64_arm_graphics-V5-ndk_so \
     vendor_lib64_libarm_egl_properties_sysprop_so \
     vendor_lib64_libarm_gralloc_properties_sysprop_so \
     vendor_lib64_libarm_mali_config_sysprops_so \
-    libgralloc_extra \
-    libgralloc_metadata \
-    libgralloctypes_mtk \
     libgwsdv2-ril \
     libhdrvideo \
     libhfmanager \
@@ -701,7 +686,6 @@ PRODUCT_PACKAGES += \
     gsm0710muxd \
     android.hardware.drm@1.4-service.widevine \
     android.hardware.gnss-service.mediatek \
-    android.hardware.graphics.allocator@4.0-service-mediatek \
     android.hardware.keymaster@4.0-service.beanpod \
     android.hardware.keymaster@4.0-service.mitee \
     android.hardware.media.c2@1.2-mediatek-64b \
@@ -735,8 +719,6 @@ PRODUCT_PACKAGES += \
     vendor_bin_hw_android_hardware_media_c2@1_2-mediatek \
     vendor_lib_libmtk_drvb_so \
     vendor_lib64_egl_libGLES_mali_so \
-    vendor_lib64_hw_android_hardware_graphics_allocator@4_0-impl-mediatek_so \
-    vendor_lib64_hw_android_hardware_graphics_mapper@4_0-impl-mediatek_so \
     vendor_lib64_hw_vulkan_mali_so \
     vendor_lib64_arm_graphics-V1-ndk_platform_so \
     vendor_lib64_arm_graphics-ndk_platform_so \
