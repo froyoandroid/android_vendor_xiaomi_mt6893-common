@@ -10529,30 +10529,6 @@ install_symlink {
 // Mali r56p0 (chopin) extras
 
 cc_prebuilt_library_shared {
-    name: "libmali_r56ext",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libmali_r56ext.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libm",
-                "libdl",
-                "libc",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libmali_compat_stubs",
     owner: "xiaomi",
     strip: {

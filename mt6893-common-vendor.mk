@@ -572,7 +572,6 @@ PRODUCT_PACKAGES += \
     libgpudataproducer \
     libmali_compat_stubs \
     libmali_iostream \
-    libmali_r56ext \
     libmtk_mali_user \
     vendor.mediatek.hardware.graphics-V1-ndk \
     libGLESr32p1 \
