@@ -833,7 +833,6 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libnvram.so",
             ],
             shared_libs: [
-                "libbase_shim",
                 "libcutils",
                 "libbase",
                 "liblog",
@@ -1602,94 +1601,6 @@ cc_prebuilt_library_shared {
                 "android.hardware.audio.common@5.0",
                 "vendor.mediatek.hardware.bluetooth.audio@2.1",
                 "android.hidl.safe_union@1.0",
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "both",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "vendor.mediatek.hardware.nvram@1.0",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/vendor.mediatek.hardware.nvram@1.0.so",
-            ],
-            shared_libs: [
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/vendor.mediatek.hardware.nvram@1.0.so",
-            ],
-            shared_libs: [
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "both",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "vendor.mediatek.hardware.nvram@1.1",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/vendor.mediatek.hardware.nvram@1.1.so",
-            ],
-            shared_libs: [
-                "vendor.mediatek.hardware.nvram@1.0",
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/vendor.mediatek.hardware.nvram@1.1.so",
-            ],
-            shared_libs: [
-                "vendor.mediatek.hardware.nvram@1.0",
                 "libhidlbase",
                 "liblog",
                 "libutils",
@@ -3757,7 +3668,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.mediatek.hardware.nvram@1.1-impl",
+    name: "vendor.mediatek.hardware.nvram-impl",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -3765,20 +3676,18 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/hw/vendor.mediatek.hardware.nvram@1.1-impl.so",
+                "proprietary/vendor/lib64/hw/vendor.mediatek.hardware.nvram-impl.so",
             ],
             shared_libs: [
                 "libbase",
                 "libcutils",
                 "libhardware",
-                "libhidlbase",
-                "libhidltransport",
                 "liblog",
                 "libutils",
                 "libnvram",
                 "libfile_op",
-                "vendor.mediatek.hardware.nvram@1.0",
-                "vendor.mediatek.hardware.nvram@1.1",
+                "libbinder_ndk",
+                "vendor.mediatek.hardware.nvram-V1-ndk",
                 "libc++",
                 "libc",
                 "libm",
@@ -8475,6 +8384,31 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "vendor.mediatek.hardware.nvram-V1-ndk",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/vendor.mediatek.hardware.nvram-V1-ndk.so",
+            ],
+            shared_libs: [
+                "libbinder_ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "vendor.mediatek.hardware.power@2.0",
     owner: "xiaomi",
     strip: {
@@ -9852,23 +9786,24 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "vendor.mediatek.hardware.nvram@1.1-service",
+    name: "vendor.mediatek.hardware.nvram-service",
     owner: "xiaomi",
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/bin/hw/vendor.mediatek.hardware.nvram@1.1-service",
+                "proprietary/vendor/bin/hw/vendor.mediatek.hardware.nvram-service",
             ],
             shared_libs: [
-                "libutils",
-                "libcutils",
-                "libhardware",
-                "libhidlbase",
-                "libhidltransport",
+                "libbase",
                 "libbinder",
-                "libnvram",
+                "libcutils",
+                "libfile_op",
+                "libhardware",
                 "liblog",
-                "vendor.mediatek.hardware.nvram@1.1",
+                "libnvram",
+                "libutils",
+                "libbinder_ndk",
+                "vendor.mediatek.hardware.nvram-V1-ndk",
                 "libc++",
                 "libc",
                 "libm",
@@ -10187,8 +10122,8 @@ cc_prebuilt_binary {
                 "libnvram",
                 "libfile_op",
                 "liblog",
-                "libconnfem",
                 "libhwm",
+                "libconnfem",
                 "libc++",
                 "libc",
                 "libm",
