@@ -719,7 +719,6 @@ PRODUCT_PACKAGES += \
     libDR \
     libaiselector \
     libdpframework \
-    libnotifyaudiohal \
     libneuron_platform.vpu \
     libneuron_runtime.5 \
     libneuron_runtime \
