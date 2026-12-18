@@ -28,11 +28,11 @@ service teei_daemon /vendor/bin/teei_daemon \
    # oneshot
 
 on boot && property:ro.boot.tee_type=2
-    chown system system /sys/bus/platform/devices/utos/dcih_notify_test
-    chown system system /sys/bus/platform/devices/utos/dcih_wait_notify_test
-    chown system system /sys/bus/platform/devices/utos/load_ut_drv
-    chown system system /sys/bus/platform/devices/utos/unload_ut_drv
-    chown system system /sys/bus/platform/devices/utos/notify_ree_dci_handler
+    chown system system /sys/bus/platform/devices/soc:utos/dcih_notify_test
+    chown system system /sys/bus/platform/devices/soc:utos/dcih_wait_notify_test
+    chown system system /sys/bus/platform/devices/soc:utos/load_ut_drv
+    chown system system /sys/bus/platform/devices/soc:utos/unload_ut_drv
+    chown system system /sys/bus/platform/devices/soc:utos/notify_ree_dci_handler
 
 #for All mode
 on load_persist_props_action && property:ro.boot.tee_type=2
