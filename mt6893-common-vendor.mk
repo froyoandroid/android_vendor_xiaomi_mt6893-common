@@ -514,6 +514,7 @@ PRODUCT_PACKAGES += \
     gatekeeper.mitee \
     gps.default \
     hwcomposer.mt6893 \
+    kmsetkey.beanpod \
     android.hardware.graphics.allocator@4.0-impl-mediatek \
     android.hardware.graphics.mapper@4.0-impl-mediatek \
     vulkan.mali \
