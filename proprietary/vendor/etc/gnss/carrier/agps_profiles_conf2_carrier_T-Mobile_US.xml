@@ -21,11 +21,20 @@
   <gnss_setting
   />
 
+   <!--  reject_non911_nilr_enable="true"  -->
+   <!--  cp_lppe_civic_enable="false"      -->
   <cp_setting
+    cp_lppe_enable="true"
+    cp_lppe_wlan_enable="true"
+    cp_lppe_srn_enable="true"
+    cp_lppe_sensor_enable="true"
+    cp_lppe_dbh_enable="true"
+
   />
 
   <up_setting
-    ca_enable="true"
+    imsi_enable="true"
+    up_lppe_civic_enable="false"
   />
 
 </mtk_agps_profiles>

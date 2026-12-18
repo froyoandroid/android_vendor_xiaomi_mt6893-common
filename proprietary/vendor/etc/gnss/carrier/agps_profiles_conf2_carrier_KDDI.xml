@@ -16,6 +16,8 @@
 
   <agps_setting
     ignore_si_for_e911="true"
+    ignore_emergency_ext_secs_from_framework="true"
+    emergency_ext_secs="300"
   />
 
   <gnss_setting
@@ -28,7 +30,7 @@
   />
 
   <up_setting
-    ca_enable="true"
+    imsi_enable="true"
     msa_enable="true"
     qop_delay="5"
     force_otdoa_assist_req="true"

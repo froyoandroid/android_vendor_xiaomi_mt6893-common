@@ -4,14 +4,22 @@
        cur_supl_profile is supported but other supl_profile are ignored.
        auto_profile_enable is not supported.
   -->
-   <!-- For China Unicom, OK to use qxwz SUPL Server on Internet.-->
-  <cur_supl_profile name="CU"
-      addr="supl.qxwz.com"
+
+  <cur_supl_profile name="Rakuten"
+      addr="supl.rm-n.jp"
       port="7275"
       tls="true"
   />
 
   <agps_setting
-      emergency_ext_secs="300"
+    ignore_si_for_e911="true"
+    ignore_emergency_ext_secs_from_framework="true"
+    emergency_ext_secs="300"
   />
+
+  <up_setting
+    imsi_enable="true"
+    operation_mode="2"
+  />
+
 </mtk_agps_profiles>
