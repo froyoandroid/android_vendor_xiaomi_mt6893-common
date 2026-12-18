@@ -519,7 +519,6 @@ PRODUCT_PACKAGES += \
     android.hardware.graphics.mapper@4.0-impl-mediatek \
     vulkan.mali \
     sensors.elliptic@2.0 \
-    sensors.mt6893 \
     vendor.mediatek.hardware.mms@1.6-impl \
     vendor.mediatek.hardware.nvram@1.1-impl \
     vendor.mediatek.hardware.pq@2.13-impl \
@@ -635,7 +634,6 @@ PRODUCT_PACKAGES += \
     librpc \
     libscltm \
     libsdrparser \
-    libsensor_custom \
     libstorage_otp \
     libsysenv \
     libthhclient \

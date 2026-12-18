@@ -3774,40 +3774,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "sensors.mt6893",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/hw/sensors.mt6893.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libcutils",
-                "libutils",
-                "libhardware",
-                "libstagefright_foundation-v33",
-                "libksensor",
-                "libhfmanager",
-                "libsensor_custom",
-                "libaedv",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "hw",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "vendor.mediatek.hardware.mms@1.6-impl",
     owner: "xiaomi",
     strip: {
@@ -6800,31 +6766,6 @@ cc_prebuilt_library_shared {
                 "libcutils",
                 "liblog",
                 "libmml-v35",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libsensor_custom",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libsensor_custom.so",
-            ],
-            shared_libs: [
-                "libhardware",
                 "libc++",
                 "libc",
                 "libm",
