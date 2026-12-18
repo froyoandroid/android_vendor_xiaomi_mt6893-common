@@ -471,7 +471,6 @@ PRODUCT_PACKAGES += \
     libladder \
     libmtcloader \
     libmtkcutils \
-    libmtkperf_client_vendor \
     libmtkproperty \
     libmtkrillog \
     libnvram \
