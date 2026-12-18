@@ -507,9 +507,7 @@ PRODUCT_PACKAGES += \
     android.hardware.gnss-impl-mediatek \
     android.hardware.gnss@2.1-impl-mediatek \
     consumerir.common \
-    fingerprint.fpc_isee.default \
     fingerprint.fpc_msee.default \
-    fingerprint.goodix.default \
     gatekeeper.beanpod \
     gatekeeper.mitee \
     gps.default \
@@ -566,8 +564,6 @@ PRODUCT_PACKAGES += \
     libgamehdr \
     libged \
     libgf_ca \
-    libgf_hal \
-    libgoodixhwfingerprint \
     libgpu_aux \
     libgpud \
     arm.mali.platform-V2-ndk \
