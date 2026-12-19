@@ -7,13 +7,6 @@ PRODUCT_SOONG_NAMESPACES += \
 
 PRODUCT_COPY_FILES += \
     vendor/xiaomi/mt6893-common/proprietary/system_ext/etc/init/android.hardware.audio.parameter_parser.service.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/android.hardware.audio.parameter_parser.service.rc \
-    vendor/xiaomi/mt6893-common/proprietary/vendor/etc/gralloc/cam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gralloc/cam.xml \
-    vendor/xiaomi/mt6893-common/proprietary/vendor/etc/gralloc/dpu.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gralloc/dpu.xml \
-    vendor/xiaomi/mt6893-common/proprietary/vendor/etc/gralloc/dpu_aeu.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gralloc/dpu_aeu.xml \
-    vendor/xiaomi/mt6893-common/proprietary/vendor/etc/gralloc/gpu.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gralloc/gpu.xml \
-    vendor/xiaomi/mt6893-common/proprietary/vendor/etc/gralloc/vpu.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gralloc/vpu.xml \
-    vendor/xiaomi/mt6893-common/proprietary/vendor/etc/init/android.hardware.audio.service-aidl.mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.audio.service-aidl.mediatek.rc \
-    vendor/xiaomi/mt6893-common/proprietary/vendor/etc/mali_platform.config:$(TARGET_COPY_OUT_VENDOR)/etc/mali_platform.config \
     vendor/xiaomi/mt6893-common/proprietary/system_ext/etc/permissions/com.android.hotwordenrollment.common.util.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/com.android.hotwordenrollment.common.util.xml \
     vendor/xiaomi/mt6893-common/proprietary/vendor/etc/.tp/thermal.conf:$(TARGET_COPY_OUT_VENDOR)/etc/.tp/thermal.conf \
     vendor/xiaomi/mt6893-common/proprietary/vendor/etc/.tp/thermal.off.conf:$(TARGET_COPY_OUT_VENDOR)/etc/.tp/thermal.off.conf \
@@ -22,7 +15,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/mt6893-common/proprietary/vendor/etc/aualgo/aualgo_arp.conf:$(TARGET_COPY_OUT_VENDOR)/etc/aualgo/aualgo_arp.conf \
     vendor/xiaomi/mt6893-common/proprietary/vendor/etc/aualgo/aualgo_azp.conf:$(TARGET_COPY_OUT_VENDOR)/etc/aualgo/aualgo_azp.conf \
     vendor/xiaomi/mt6893-common/proprietary/vendor/etc/audio_em.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_em.xml \
-    vendor/xiaomi/mt6893-common/proprietary/vendor/etc/elliptic_sensor.xml:$(TARGET_COPY_OUT_VENDOR)/etc/elliptic_sensor.xml \
     vendor/xiaomi/mt6893-common/proprietary/vendor/etc/audio_param/BtInfo_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/BtInfo_AudioParam.xml \
     vendor/xiaomi/mt6893-common/proprietary/vendor/etc/audio_param/BtInfo_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/BtInfo_ParamUnitDesc.xml \
     vendor/xiaomi/mt6893-common/proprietary/vendor/etc/audio_param/CRSVolUI_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/CRSVolUI_AudioParam.xml \
@@ -134,6 +126,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/mt6893-common/proprietary/vendor/etc/aurisys_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/aurisys_config.xml \
     vendor/xiaomi/mt6893-common/proprietary/vendor/etc/aurisys_config_hifi3_B100.xml:$(TARGET_COPY_OUT_VENDOR)/etc/aurisys_config_hifi3_B100.xml \
     vendor/xiaomi/mt6893-common/proprietary/vendor/etc/aurisys_config_rv.xml:$(TARGET_COPY_OUT_VENDOR)/etc/aurisys_config_rv.xml \
+    vendor/xiaomi/mt6893-common/proprietary/vendor/etc/cust_silky_brightness.xml:$(TARGET_COPY_OUT_VENDOR)/etc/cust_silky_brightness.xml \
     vendor/xiaomi/mt6893-common/proprietary/vendor/etc/dolby/dax-default.xml:$(TARGET_COPY_OUT_VENDOR)/etc/dolby/dax-default.xml \
     vendor/xiaomi/mt6893-common/proprietary/vendor/etc/ecc_list.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ecc_list.xml \
     vendor/xiaomi/mt6893-common/proprietary/vendor/etc/ecc_list_OP01.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ecc_list_OP01.xml \
@@ -145,6 +138,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/mt6893-common/proprietary/vendor/etc/ecc_list_OP20.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ecc_list_OP20.xml \
     vendor/xiaomi/mt6893-common/proprietary/vendor/etc/ecc_list_OP236.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ecc_list_OP236.xml \
     vendor/xiaomi/mt6893-common/proprietary/vendor/etc/ecc_list_preference.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ecc_list_preference.xml \
+    vendor/xiaomi/mt6893-common/proprietary/vendor/etc/elliptic_sensor.xml:$(TARGET_COPY_OUT_VENDOR)/etc/elliptic_sensor.xml \
     vendor/xiaomi/mt6893-common/proprietary/vendor/etc/gnss/agps_profiles_conf2.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/agps_profiles_conf2.xml \
     vendor/xiaomi/mt6893-common/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_ATnT_Mexico.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_ATnT_Mexico.xml \
     vendor/xiaomi/mt6893-common/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_ATnT_US.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_ATnT_US.xml \
@@ -184,9 +178,16 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/mt6893-common/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_Verizon_Wireless.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_Verizon_Wireless.xml \
     vendor/xiaomi/mt6893-common/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_Virgin_Mobile.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_Virgin_Mobile.xml \
     vendor/xiaomi/mt6893-common/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_nTelos.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_nTelos.xml \
+    vendor/xiaomi/mt6893-common/proprietary/vendor/etc/gralloc/cam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gralloc/cam.xml \
+    vendor/xiaomi/mt6893-common/proprietary/vendor/etc/gralloc/dpu.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gralloc/dpu.xml \
+    vendor/xiaomi/mt6893-common/proprietary/vendor/etc/gralloc/dpu_aeu.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gralloc/dpu_aeu.xml \
+    vendor/xiaomi/mt6893-common/proprietary/vendor/etc/gralloc/gpu.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gralloc/gpu.xml \
+    vendor/xiaomi/mt6893-common/proprietary/vendor/etc/gralloc/vpu.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gralloc/vpu.xml \
+    vendor/xiaomi/mt6893-common/proprietary/vendor/etc/init/android.hardware.audio.service-aidl.mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.audio.service-aidl.mediatek.rc \
     vendor/xiaomi/mt6893-common/proprietary/vendor/etc/init/android.hardware.drm@1.4-service.widevine.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.drm@1.4-service.widevine.rc \
     vendor/xiaomi/mt6893-common/proprietary/vendor/etc/init/android.hardware.gnss-service.mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.gnss-service.mediatek.rc \
-    vendor/xiaomi/mt6893-common/proprietary/vendor/etc/init/android.hardware.graphics.allocator@4.0-service-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.graphics.allocator@4.0-service-mediatek.rc \
+    vendor/xiaomi/mt6893-common/proprietary/vendor/etc/init/android.hardware.graphics.allocator-V2-service-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.graphics.allocator-V2-service-mediatek.rc \
+    vendor/xiaomi/mt6893-common/proprietary/vendor/etc/init/android.hardware.graphics.composer@3.3-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.graphics.composer@3.3-service.rc \
     vendor/xiaomi/mt6893-common/proprietary/vendor/etc/init/android.hardware.keymaster@4.0-service.beanpod.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.keymaster@4.0-service.beanpod.rc \
     vendor/xiaomi/mt6893-common/proprietary/vendor/etc/init/android.hardware.keymaster@4.0-service.mitee.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.keymaster@4.0-service.mitee.rc \
     vendor/xiaomi/mt6893-common/proprietary/vendor/etc/init/android.hardware.media.c2-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.media.c2-mediatek.rc \
@@ -221,6 +222,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/mt6893-common/proprietary/vendor/etc/init/vendor.microtrust.hardware.thh@2.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.microtrust.hardware.thh@2.0-service.rc \
     vendor/xiaomi/mt6893-common/proprietary/vendor/etc/libnfc-hal-st.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-hal-st.conf \
     vendor/xiaomi/mt6893-common/proprietary/vendor/etc/libnfc-nci.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-nci.conf \
+    vendor/xiaomi/mt6893-common/proprietary/vendor/etc/mali_platform.config:$(TARGET_COPY_OUT_VENDOR)/etc/mali_platform.config \
     vendor/xiaomi/mt6893-common/proprietary/vendor/etc/md/cacerts/ikev2/DigiCertGlobalRootCA.crt:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/ikev2/DigiCertGlobalRootCA.crt \
     vendor/xiaomi/mt6893-common/proprietary/vendor/etc/md/cacerts/ikev2/DigiCertGlobalRootG2.crt:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/ikev2/DigiCertGlobalRootG2.crt \
     vendor/xiaomi/mt6893-common/proprietary/vendor/etc/md/cacerts/ikev2/DigiCertGlobalRootG3.crt:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/ikev2/DigiCertGlobalRootG3.crt \
@@ -458,11 +460,8 @@ PRODUCT_PACKAGES += \
     libaedv \
     libapusys \
     libbwc \
-    libconnfem \
-    libcustom_nvram \
     libdapparamstorage \
     libdeccfg \
-    libfile_op \
     libgz_gp_client \
     libgz_uree \
     libimsg_log \
@@ -473,8 +472,6 @@ PRODUCT_PACKAGES += \
     libmtkcutils \
     libmtkproperty \
     libmtkrillog \
-    libnvram \
-    libnvram_sec \
     libstagefright_soft_ac4dec \
     libstagefright_soft_ddpdec \
     libstagefrightdolby \
@@ -489,19 +486,88 @@ PRODUCT_PACKAGES += \
     libswgamedap \
     libswvqe \
     vendor.dolby.hardware.dms@2.0 \
+    vendor.mediatek.hardware.videotelephony@1.0_vendor \
     AV1SecureVdecCA \
     AVCSecureVdecCA \
     HEVCSecureVdecCA \
     VP9SecureVdecCA \
+    libAVCSecureVencCA \
+    libthermalalgo \
+    libvcodec_oal \
+    libvcodec_utility_v3a \
+    libvcodecdrv_header_stub \
+    libvcodecdrv_v3a \
+    libvpudv3a_vcodec \
+    APUWareApusysServer \
+    APUWareHmpServer \
+    APUWareUtilsServer \
+    APUWareXrpServer_v2 \
+    android.hardware.audio.core-impl-mediatek \
+    android.hardware.bluetooth.audio-impl-mediatek \
+    arm.mali.platform-V2-ndk \
+    libGLES_meow \
+    libGLESr32p1 \
+    libMEOW_data \
+    libMEOW_gift \
+    libMEOW_qt \
+    libMEOW_trace \
+    libGLES_mali \
+    android.hardware.audio.effect.aidl-impl-mediatek \
+    android.hardware.gnss-impl-mediatek \
+    android.hardware.soundtrigger3-impl \
+    audio.primary.mt6893 \
     audio.r_submix.mt6893 \
     audio.usb.default \
     audio_radar.primary.default \
+    consumerir.common \
+    fingerprint.fpc_msee.default \
+    gatekeeper.beanpod \
+    gatekeeper.mitee \
+    gps.default \
+    hwcomposer.mt6893 \
+    kmsetkey.beanpod \
+    motorola.hardware.audio.radar2-impl \
+    android.hardware.graphics.allocator-V2-mediatek \
+    mapper.mediatek \
+    vulkan.mali \
+    sensors.elliptic@2.0 \
     sound_trigger.primary.default \
     vendor.mediatek.hardware.audio-impl \
-    libAVCSecureVencCA \
+    vendor.mediatek.hardware.gnss-impl \
+    vendor.mediatek.hardware.mms@1.6-impl \
+    vendor.mediatek.hardware.nvram-impl \
+    vendor.mediatek.hardware.pq@2.13-impl \
+    vendor.mediatek.hardware.videotelephony@1.0-impl \
+    libDR \
+    libDefaultFpsActor \
+    libFrameRecord \
+    libJpgEncPipe \
     libMtkSpeechEnh \
     libMtkSpeechEnh_swb \
+    libNoFpsActor \
+    libOpenCL \
     lib_iir \
+    libaal_cust \
+    libaal_key \
+    libaal_mtk \
+    libaalservice \
+    libaiselector-mms \
+    libaiselector-v35 \
+    libaiselector \
+    libaiselector_cust \
+    libaispq \
+    libalsautils-stock \
+    libappgamepq \
+    libapu_mdw \
+    libapu_mdw_batch \
+    libapusys_edma \
+    libarmnn \
+    libarmnn_ndk.mtk.vndk \
+    libaualgo_arp_wrapper \
+    libaualgo_azp_wrapper \
+    libaualgo_foundation \
+    libaudio_aidl_conversion_common_ndk_prebuilt \
+    libaudio_param_parser-vnd \
     libaudiocompensationfilter_vendor \
     libaudiocompensationfilterc \
     libaudiocomponentengine_vendor \
@@ -518,94 +584,6 @@ PRODUCT_PACKAGES += \
     libbessound_hd_mtk_vendor \
     libblisrc32_vendor \
     libbluetooth_audio_session_aidl_mtk \
-    libcvsd_mtk \
-    libmsbc_mtk \
-    libmtklimiter_vendor \
-    libmtkshifter_vendor \
-    libmtkspparser \
-    libnxp_extamp_intf \
-    librt_extamp_intf \
-    libspeech_enh_lib \
-    libspeechparser_vendor \
-    libthermalalgo \
-    libvcodec_oal \
-    libvcodec_utility_v3a \
-    libvcodecdrv_header_stub \
-    libvcodecdrv_v3a \
-    libvow_ap_test_aa \
-    libvow_ap_test_dd \
-    libvow_ap_test_ha \
-    libvow_ap_test_hh \
-    libvow_ap_test_nn \
-    libvow_ap_test_trip_aa \
-    libvow_ap_test_trip_dd \
-    libvow_ap_test_trip_ha \
-    libvow_ap_test_trip_hh \
-    libvow_ap_test_trip_nn \
-    libvow_ap_test_vaca_aa \
-    libvow_ap_test_vaca_dd \
-    libvow_ap_test_vaca_ha \
-    libvow_ap_test_vaca_hh \
-    libvow_ap_test_vaca_nn \
-    libvow_comp_test \
-    libvpudv3a_vcodec \
-    APUWareApusysServer \
-    APUWareHmpServer \
-    APUWareUtilsServer \
-    APUWareXrpServer_v2 \
-    android.hardware.audio.core-impl-mediatek \
-    android.hardware.bluetooth.audio-impl-mediatek \
-    libGLES_meow \
-    libMEOW_data \
-    libMEOW_gift \
-    libMEOW_qt \
-    libMEOW_trace \
-    libGLES_mali \
-    android.hardware.audio.effect.aidl-impl-mediatek \
-    android.hardware.gnss-impl-mediatek \
-    android.hardware.soundtrigger3-impl \
-    audio.primary.mt6893 \
-    consumerir.common \
-    fingerprint.fpc_msee.default \
-    gatekeeper.beanpod \
-    gatekeeper.mitee \
-    gps.default \
-    hwcomposer.mt6893 \
-    kmsetkey.beanpod \
-    motorola.hardware.audio.radar2-impl \
-    android.hardware.graphics.allocator@4.0-impl-mediatek \
-    android.hardware.graphics.mapper@4.0-impl-mediatek \
-    vulkan.mali \
-    sensors.elliptic@2.0 \
-    vendor.mediatek.hardware.gnss-impl \
-    vendor.mediatek.hardware.mms@1.6-impl \
-    vendor.mediatek.hardware.nvram-impl \
-    vendor.mediatek.hardware.pq@2.13-impl \
-    vendor.mediatek.hardware.videotelephony@1.0-impl \
-    libDefaultFpsActor \
-    libFrameRecord \
-    libJpgEncPipe \
-    libNoFpsActor \
-    libOpenCL \
-    libaal_cust \
-    libaal_key \
-    libaal_mtk \
-    libaalservice \
-    libaiselector-v35 \
-    libaiselector_cust \
-    libaispq \
-    libalsautils-stock \
-    libappgamepq \
-    libapu_mdw \
-    libapu_mdw_batch \
-    libapusys_edma \
-    libarmnn \
-    libarmnn_ndk.mtk.vndk \
-    libaualgo_arp_wrapper \
-    libaualgo_azp_wrapper \
-    libaualgo_foundation \
-    libaudio_aidl_conversion_common_ndk_prebuilt \
-    libaudio_param_parser-vnd \
     libbluetooth_mtk \
     libbluetooth_mtk_pure \
     libbt-vendor \
@@ -622,9 +600,14 @@ PRODUCT_PACKAGES += \
     libcodec2_vpp_qt_plugin \
     libcodec2_vpp_rs_plugin \
     libcomposer_ext \
+    libconnfem \
+    libcustom_nvram \
+    libcvsd_mtk \
     libdlbdsservice \
+    libdpframework-mms \
     libdpframework-v35 \
     libdre \
+    libfile_op \
     libforkexecwrap \
     libformatter-mtk \
     libgamehdr \
@@ -632,23 +615,8 @@ PRODUCT_PACKAGES += \
     libgf_ca \
     libgpu_aux \
     libgpud \
-    arm.mali.platform-V2-ndk \
-    libgpudataproducer \
-    libmali_compat_stubs \
-    libmali_iostream \
-    libmtk_mali_user \
-    vendor.mediatek.hardware.graphics-V1-ndk \
-    vendor.mediatek.hardware.lbs-V1-ndk \
-    libGLESr32p1 \
     libgpud_stock \
-    arm.graphics-V5-ndk \
-    libarm_egl_properties_sysprop \
-    libarm_gralloc_properties_sysprop \
-    libarm_mali_config_sysprops \
-    vendor_lib64_arm_graphics-V5-ndk_so \
-    vendor_lib64_libarm_egl_properties_sysprop_so \
-    vendor_lib64_libarm_gralloc_properties_sysprop_so \
-    vendor_lib64_libarm_mali_config_sysprops_so \
+    libgpudataproducer \
     libgralloc_extra \
     libgralloc_metadata \
     libgralloctypes_mtk \
@@ -659,20 +627,26 @@ PRODUCT_PACKAGES += \
     libjpeg-alpha-oal_vendor \
     libjpeg-alpha_vendor \
     libksensor \
+    libmali_compat_stubs \
+    libmali_iostream \
     libmipc \
     libmmagent \
     libmml-v35 \
-    libmml \
     libmnetlink_v104 \
     libmnl-mtk \
+    libmsbc_mtk \
     libmtk-ril \
+    libmtk_mali_user \
     libmtkconfig \
     libmtkconfigutils \
     libmtkhardware_legacy \
+    libmtklimiter_vendor \
     libmtkmipc-ril \
     libmtknetcap \
     libmtknetutils \
     libmtkrilutils \
+    libmtkshifter_vendor \
+    libmtkspparser \
     libmtksysutils \
     libmtktinyxml \
     libmtkutils \
@@ -682,18 +656,25 @@ PRODUCT_PACKAGES += \
     libneuron_wrapper \
     libneuropilot_hal_utils \
     libnir_neon_driver_ndk.mtk.vndk \
+    libnvram \
+    libnvram_sec \
+    libnxp_extamp_intf \
     liboemcrypto \
     libpq_cust_base \
     libpqframework \
     libpqhdrmetaparser \
     libpqparamparser-v35 \
-    libpqparamparser \
     libpqsharememory \
     libpqtuning \
+    libpqxmlparser \
     libratconfig \
     librilfusion \
+    librt_extamp_intf \
     libscltm \
     libsdrparser \
+    libsilkybrightnesscore \
+    libspeech_enh_lib \
+    libspeechparser_vendor \
     libstorage_otp \
     libsysenv \
     libthhclient \
@@ -703,6 +684,22 @@ PRODUCT_PACKAGES += \
     liburee_meta_drmkeyinstall \
     libvia-ril \
     libviamipc-ril \
+    libvow_ap_test_aa \
+    libvow_ap_test_dd \
+    libvow_ap_test_ha \
+    libvow_ap_test_hh \
+    libvow_ap_test_nn \
+    libvow_ap_test_trip_aa \
+    libvow_ap_test_trip_dd \
+    libvow_ap_test_trip_ha \
+    libvow_ap_test_trip_hh \
+    libvow_ap_test_trip_nn \
+    libvow_ap_test_vaca_aa \
+    libvow_ap_test_vaca_dd \
+    libvow_ap_test_vaca_ha \
+    libvow_ap_test_vaca_hh \
+    libvow_ap_test_vaca_nn \
+    libvow_comp_test \
     libvpu5 \
     libwpa_client \
     libwpfa \
@@ -712,16 +709,20 @@ PRODUCT_PACKAGES += \
     motorola.hardware.audio.radar2-V1-ndk \
     motrilutils \
     arm.graphics-V1-ndk_platform \
+    arm.graphics-V5-ndk \
     arm.graphics-ndk_platform \
-    libDR \
-    libaiselector \
+    libarm_egl_properties_sysprop \
+    libarm_gralloc_properties_sysprop \
+    libarm_mali_config_sysprops \
     libdpframework \
+    libmml \
     libneuron_platform.vpu \
     libneuron_runtime.5 \
     libneuron_runtime \
     libnir_neon_driver \
     libpq_prot \
     libpq_sec \
+    libpqparamparser \
     mtk_lbs_service-impl \
     vendor.dolby.hardware.dms@2.0-impl \
     vendor.mediatek.hardware.apuware.apusys@2.0 \
@@ -729,8 +730,11 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.apuware.hmp@1.0 \
     vendor.mediatek.hardware.apuware.utils@2.0 \
     vendor.mediatek.hardware.apuware.xrp@2.0 \
+    vendor.mediatek.hardware.composer_ext-V1-ndk \
     vendor.mediatek.hardware.composer_ext@1.0 \
     vendor.mediatek.hardware.gnss-V2-ndk \
+    vendor.mediatek.hardware.graphics-V1-ndk \
+    vendor.mediatek.hardware.lbs-V1-ndk \
     vendor.mediatek.hardware.mmagent-V1-ndk \
     vendor.mediatek.hardware.mmagent@1.0 \
     vendor.mediatek.hardware.mmagent@1.1 \
@@ -777,7 +781,8 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.pq@2.8 \
     vendor.mediatek.hardware.pq@2.9 \
     vendor.mediatek.hardware.pq_aidl-V2-ndk \
-    vendor.mediatek.hardware.videotelephony@1.0_vendor \
+    vendor.mediatek.hardware.pq_aidl-V4-ndk \
+    vendor.mediatek.hardware.pq_aidl-V7-ndk \
     vendor.microtrust.hardware.soter@1.0 \
     vendor.microtrust.hardware.thh@2.0 \
     vendor.xiaomi.hardware.soterservice@1.0 \
@@ -791,8 +796,12 @@ PRODUCT_PACKAGES += \
     bluetooth_audio_mtk.xml \
     gnss-mtk-default.xml \
     gnss-mtk.xml \
+    manifest_allocator.xml \
     manifest_android.hardware.drm@1.4-service.widevine.xml \
+    manifest_hwcomposer.xml \
+    manifest_media_c2_V1_2_default.xml \
     manifest_vendor.dolby.hardware.dms.xml \
+    mapper.mediatek.xml \
     motorola.hardware.audio.radar2.xml \
     mtk_lbs_service.xml \
     bp_kmsetkey_ca \
@@ -803,7 +812,8 @@ PRODUCT_PACKAGES += \
     android.hardware.audio.service-aidl.mediatek \
     android.hardware.drm@1.4-service.widevine \
     android.hardware.gnss-service.mediatek \
-    android.hardware.graphics.allocator@4.0-service-mediatek \
+    android.hardware.graphics.allocator-V2-service-mediatek \
+    android.hardware.graphics.composer@3.3-service \
     android.hardware.keymaster@4.0-service.beanpod \
     android.hardware.keymaster@4.0-service.mitee \
     android.hardware.media.c2-mediatek \
@@ -838,20 +848,22 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     vendor_lib_libmtk_drvb_so \
     vendor_lib64_egl_libGLES_mali_so \
-    vendor_lib64_hw_android_hardware_graphics_allocator@4_0-impl-mediatek_so \
-    vendor_lib64_hw_android_hardware_graphics_mapper@4_0-impl-mediatek_so \
+    vendor_lib64_hw_android_hardware_graphics_allocator-V2-mediatek_so \
+    vendor_lib64_hw_mapper_mediatek_so \
     vendor_lib64_hw_vulkan_mali_so \
     vendor_lib64_arm_graphics-V1-ndk_platform_so \
+    vendor_lib64_arm_graphics-V5-ndk_so \
     vendor_lib64_arm_graphics-ndk_platform_so \
-    vendor_lib64_libaiselector_so \
+    vendor_lib64_libarm_egl_properties_sysprop_so \
+    vendor_lib64_libarm_gralloc_properties_sysprop_so \
+    vendor_lib64_libarm_mali_config_sysprops_so \
     vendor_lib64_libdpframework_so \
+    vendor_lib64_libmml_so \
     vendor_lib64_libmtk_drvb_so \
     vendor_lib64_libneuron_platform_vpu_so \
     vendor_lib64_libneuron_runtime_5_so \
     vendor_lib64_libneuron_runtime_so \
     vendor_lib64_libnir_neon_driver_so \
     vendor_lib64_libpq_prot_so \
-    vendor_lib64_libpq_sec_so
-
-PRODUCT_PACKAGES += \
-    manifest_media_c2_V1_2_default.xml
+    vendor_lib64_libpq_sec_so \
+    vendor_lib64_libpqparamparser_so
