@@ -486,6 +486,7 @@ PRODUCT_PACKAGES += \
     vendor.dolby.dms-V1-ndk \
     libdmshal \
     libdlbpreg \
+    libaudio_aidl_conversion_common_ndk_prebuilt-v4 \
     libswdapaidl \
     libswgamedapaidl \
     libdlbvolaidl \
