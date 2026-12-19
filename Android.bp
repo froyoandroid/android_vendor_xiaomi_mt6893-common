@@ -3027,7 +3027,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.mediatek.hardware.pq@2.13-impl",
+    name: "vendor.mediatek.hardware.pq_aidl-impl",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -3035,38 +3035,30 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/hw/vendor.mediatek.hardware.pq@2.13-impl.so",
+                "proprietary/vendor/lib64/hw/vendor.mediatek.hardware.pq_aidl-impl.so",
             ],
             shared_libs: [
-                "libhidlbase",
-                "libhidltransport",
+                "libbase",
                 "libhwbinder",
                 "liblog",
-                "libutils-v32",
+                "libutils",
                 "libcutils",
-                "libpq_prot",
-                "libhidlmemory",
+                "libpq_sec",
                 "libtinyxml2-v34",
-                "vendor.mediatek.hardware.pq@2.0",
-                "vendor.mediatek.hardware.pq@2.1",
-                "vendor.mediatek.hardware.pq@2.2",
-                "vendor.mediatek.hardware.pq@2.3",
-                "vendor.mediatek.hardware.pq@2.4",
-                "vendor.mediatek.hardware.pq@2.5",
-                "vendor.mediatek.hardware.pq@2.6",
-                "vendor.mediatek.hardware.pq@2.7",
-                "vendor.mediatek.hardware.pq@2.8",
-                "vendor.mediatek.hardware.pq@2.9",
-                "vendor.mediatek.hardware.pq@2.10",
-                "vendor.mediatek.hardware.pq@2.11",
-                "vendor.mediatek.hardware.pq@2.12",
-                "vendor.mediatek.hardware.pq@2.13",
-                "android.hidl.allocator@1.0",
-                "android.hidl.memory@1.0",
+                "vendor.mediatek.hardware.pq_aidl-V7-ndk",
+                "libcomposer_ext",
+                "libui",
+                "libgralloc_extra",
+                "libbinder_ndk",
+                "libbinder",
+                "vendor.mediatek.hardware.mmagent-V1-ndk",
                 "libdrm",
                 "libmml",
                 "libpqframework",
+                "libdmabufheap",
                 "libsync",
+                "libpqxmlparser",
+                "libgz_uree-pq",
                 "libaalservice",
                 "libc++",
                 "libc",
@@ -3429,6 +3421,32 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libaal_sec",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libaal_sec.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libcutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libaalservice",
     owner: "xiaomi",
     strip: {
@@ -3443,13 +3461,15 @@ cc_prebuilt_library_shared {
                 "libutils",
                 "libcutils",
                 "liblog",
-                "libaal_mtk",
+                "libaal_sec",
+                "libbase",
                 "libhardware",
-                "libhidlbase",
                 "libgralloc_extra",
-                "android.frameworks.sensorservice@1.0",
-                "android.hardware.sensors@1.0",
-                "android.hardware.sensors@1.0-convert-shared",
+                "libcomposer_ext",
+                "libbinder_ndk",
+                "android.frameworks.sensorservice-V1-ndk",
+                "android.hardware.sensors-V3-ndk",
+                "libsensorndkbridge",
                 "libdrm",
                 "libc++",
                 "libc",
@@ -5586,6 +5606,31 @@ cc_prebuilt_library_shared {
                 "libion",
                 "libc",
                 "libc++",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libgz_uree-pq",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libgz_uree-pq.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libc++",
+                "libc",
                 "libm",
                 "libdl",
             ],
@@ -11306,20 +11351,15 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "vendor.mediatek.hardware.pq@2.2-service",
+    name: "vendor.mediatek.hardware.pq_aidl-service",
     owner: "xiaomi",
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/bin/hw/vendor.mediatek.hardware.pq@2.2-service",
+                "proprietary/vendor/bin/hw/vendor.mediatek.hardware.pq_aidl-service",
             ],
             shared_libs: [
-                "libhidlbase",
-                "libhidltransport",
-                "liblog",
-                "libutils",
-                "libhardware",
-                "vendor.mediatek.hardware.pq@2.13",
+                "vendor.mediatek.hardware.pq_aidl-impl",
                 "libc++",
                 "libc",
                 "libm",
