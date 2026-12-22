@@ -5746,15 +5746,16 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libmmagent.so",
+                "proprietary/vendor/lib64/mt6893/libmmagent.so",
             ],
             shared_libs: [
+                "libneuron_runtime.5",
                 "libion",
                 "libion_mtk",
                 "libcutils",
                 "liblog",
                 "libutils",
-                "libneuron_runtime.5",
+                "libdmabufheap",
                 "libc++",
                 "libc",
                 "libm",
@@ -5763,6 +5764,7 @@ cc_prebuilt_library_shared {
         },
     },
     compile_multilib: "64",
+    relative_install_path: "mt6893",
     prefer: true,
     soc_specific: true,
 }
@@ -11771,6 +11773,13 @@ install_symlink {
 }
 
 install_symlink {
+    name: "vendor_lib64_libmmagent_so",
+    soc_specific: true,
+    installed_location: "lib64/libmmagent.so",
+    symlink_target: "/vendor/lib64/mt6893/libmmagent.so",
+}
+
+install_symlink {
     name: "vendor_lib64_libmml_so",
     soc_specific: true,
     installed_location: "lib64/libmml.so",
@@ -12062,6 +12071,40 @@ cc_prebuilt_binary {
                 "libdapparamstorage",
                 "libdmshal",
                 "libdlbdsservice",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    prefer: true,
+    relative_install_path: "hw",
+    soc_specific: true,
+}
+
+cc_prebuilt_binary {
+    name: "vendor.mediatek.hardware.mmagent-service",
+    owner: "xiaomi",
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/bin/hw/vendor.mediatek.hardware.mmagent-service",
+            ],
+            shared_libs: [
+                "libcutils",
+                "libmmagent",
+                "libbase",
+                "libhidlbase",
+                "liblog",
+                "libutils",
+                "libgralloc_extra",
+                "vendor.mediatek.hardware.mmagent-V1-ndk",
+                "libbinder_ndk",
                 "libc++",
                 "libc",
                 "libm",
