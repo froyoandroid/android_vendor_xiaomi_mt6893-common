@@ -11055,6 +11055,43 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
+    name: "vendor.mediatek.hardware.mms-service",
+    owner: "xiaomi",
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/bin/hw/vendor.mediatek.hardware.mms-service",
+            ],
+            shared_libs: [
+                "libcutils",
+                "libhardware",
+                "libbase",
+                "liblog",
+                "libion",
+                "libion_mtk",
+                "libdpframework",
+                "libsync",
+                "libutils",
+                "libgralloc_extra",
+                "vendor.mediatek.hardware.mms-V1-ndk",
+                "libbinder_ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    prefer: true,
+    relative_install_path: "hw",
+    soc_specific: true,
+}
+
+cc_prebuilt_binary {
     name: "vendor.mediatek.hardware.mms@1.6-service",
     owner: "xiaomi",
     target: {
