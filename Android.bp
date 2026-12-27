@@ -119,51 +119,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libapusys",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libapusys.so",
-            ],
-            shared_libs: [
-                "libbase",
-                "liblog",
-                "libcutils",
-                "libion",
-                "libion_mtk",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libapusys.so",
-            ],
-            shared_libs: [
-                "libbase",
-                "liblog",
-                "libcutils",
-                "libion",
-                "libion_mtk",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "both",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libbwc",
     owner: "xiaomi",
     strip: {
@@ -1025,53 +980,6 @@ cc_prebuilt_library_shared {
     },
     compile_multilib: "both",
     check_elf_files: false,
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libvpu",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libvpu.so",
-            ],
-            shared_libs: [
-                "libbase",
-                "libion",
-                "liblog",
-                "libcutils",
-                "libapusys",
-                "libion_mtk",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libvpu.so",
-            ],
-            shared_libs: [
-                "libbase",
-                "libion",
-                "liblog",
-                "libcutils",
-                "libapusys",
-                "libion_mtk",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "both",
     prefer: true,
     soc_specific: true,
 }
@@ -8253,10 +8161,15 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/mt6893/libneuron_runtime.so",
             ],
             shared_libs: [
-                "libm",
                 "libdl",
-                "libz",
                 "liblog",
+                "libz",
+                "libapusys",
+                "libneuron_platform",
+                "libion",
+                "libion_mtk",
+                "libvpu",
+                "libm",
                 "libc",
             ],
         },
