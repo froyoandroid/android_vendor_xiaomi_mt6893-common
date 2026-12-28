@@ -505,7 +505,8 @@ PRODUCT_PACKAGES += \
     libvcodec_oal \
     libvcodec_utility_v3a \
     libvcodecdrv_header_stub \
-    libvcodecdrv_v3a \
+    libvcodecdrv_lyriq \
+    libvcodecdrv_stock \
     libvpudv3a_vcodec \
     APUWareApusysServer \
     APUWareHmpServer \

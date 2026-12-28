@@ -1374,7 +1374,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libvcodecdrv_v3a",
+    name: "libvcodecdrv_lyriq",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -1382,12 +1382,42 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libvcodecdrv_v3a.so",
+                "proprietary/vendor/lib/libvcodecdrv_lyriq.so",
             ],
             shared_libs: [
                 "libcutils",
                 "liblog",
                 "libvcodec_utility_v3a",
+                "libmtk_drvb",
+                "libion",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libvcodecdrv_stock",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libvcodecdrv_stock.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libvcodec_utility_v3a",
+                "libvcodec_oal",
                 "libmtk_drvb",
                 "libion",
                 "libc++",
