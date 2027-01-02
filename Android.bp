@@ -3144,7 +3144,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libaal_cust.so",
             ],
             shared_libs: [
-                "libaal_mtk",
+                "libaal_sec",
                 "libcutils",
                 "liblog",
                 "libc++",
@@ -6542,8 +6542,8 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libcutils",
-                "libaal_mtk",
-                "libpq_prot",
+                "libaal_sec",
+                "libpq_sec",
                 "liblog",
                 "libc++",
                 "libc",
