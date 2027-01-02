@@ -1223,6 +1223,7 @@ cc_prebuilt_library_shared {
                 "libcutils",
                 "libgz_uree",
                 "libgz_gp_client",
+                "libdmabufheap",
                 "libc++",
                 "libc",
                 "libm",
